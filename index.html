@@ -9,27 +9,22 @@
 
 <body>
 
-<div id="welcome">
-    <h1>TROLLMUZIK</h1>
-    <button onclick="showMusic()">Слушать</button>
+<h1>TROLLMUZIK</h1>
+
+<div class="tracks">
+
+<div class="track">
+<img src="cover1.jpg" width="250">
+<h2>HIPER</h2>
+<audio controls>
+<source src="track1.mp3" type="audio/mpeg">
+</audio>
 </div>
 
-<div id="music" style="display:none;">
-
-    <div class="track">
-        <img src="./covers/cover1.jpg" alt="Обложка">
-
-        <h2>Первый трек</h2>
-
-        <audio controls>
-            <source src="./music/track1.mp3" type="audio/mpeg">
-            Ваш браузер не поддерживает аудио.
-        </audio>
-    </div>
-
+<div class="track">
+<img src="cover2.jpg" width="250">
+<h2>Второй трек</h2>
+<audio controls>
+<source src="track2.mp3" type="audio/mpeg">
+</audio>
 </div>
-
-<script src="script.js"></script>
-
-</body>
-</html>
